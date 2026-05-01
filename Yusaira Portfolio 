@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Web Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            margin: 20px;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #4CAF50;
+        }
+
+        img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #333;
+            color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>YUSAIRA YASIR</h1>
+</header>
+
+<section>
+    <h2>Introduction</h2>
+    <p>Hello, I’m Yusaira Yasir. I am a student of Associate Engineering (C.I.T) and currently working as a teacher.</p>
+</section>
+
+<section>
+    <h2>Habits & Hobbies</h2>
+    <ul>
+        <li>Reading books</li>
+        <li>Teaching students</li>
+        <li>Learning new technologies</li>
+        <li>Using computer applications</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Strengths & Weaknesses</h2>
+    <p><strong>Strengths:</strong> Hardworking, Responsible, Good communication skills</p>
+    <p><strong>Weaknesses:</strong> Overthinking, Sometimes shy</p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <ul>
+        <li>CIT</li>
+        <li>E-Commerce</li>
+        <li>IT Assistant Course Completed</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <p>Associate Engineering (C.I.T)</p>
+</section>
+
+            <th>Time</th>
+            <th>Activity</th>
+        </tr>
+        <tr>
+            <td>Morning</td>
+            <td>Study & Preparation</td>
+        </tr>
+        <tr>
+            <td>Afternoon</td>
+            <td>Teaching</td>
+        </tr>
+        <tr>
+            <td>Evening</td>
+            <td>Practice & Learning</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>Contact Information</h2>
+    <p>Email: yusairabhojani78@email.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Yusaira Yasir</p>
+</footer>
+
+</body>
+</html>
